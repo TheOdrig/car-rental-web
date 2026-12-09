@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="880" height="250" role="img" aria-labelledby="t d">
+<title id="t">Request path from the browser to the Car Rental API</title>
+<desc id="d">The browser calls same-origin Next route handlers with cookies through proxy.ts. The route handlers call the Car Rental API from the server with a bearer token when available. For protected paths proxy.ts also renews the session against the API.</desc>
+<rect width="880" height="250" rx="10" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#59636e"/></marker></defs>
+<g font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#1f2328" text-anchor="middle">
+<rect x="24" y="90" width="160" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="104.0" y="120" font-weight="600" font-size="15" fill="#1f2328">Browser</text>
+<text x="104.0" y="142" font-size="12" fill="#59636e">React UI, no API calls</text>
+<rect x="248" y="90" width="160" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="328.0" y="120" font-weight="600" font-size="15" fill="#1f2328">proxy.ts</text>
+<text x="328.0" y="142" font-size="12" fill="#59636e">route access, renewal</text>
+<rect x="472" y="90" width="160" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="552.0" y="120" font-weight="600" font-size="15" fill="#1f2328">Route handlers</text>
+<text x="552.0" y="142" font-size="12" fill="#59636e">src/app/api, server side</text>
+<rect x="696" y="90" width="160" height="70" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+<text x="776.0" y="120" font-weight="600" font-size="15" fill="#0969da">Car Rental API</text>
+<text x="776.0" y="142" font-size="12" fill="#59636e">Spring Boot backend</text>
+<line x1="188" y1="125.0" x2="244" y2="125.0" stroke="#59636e" stroke-width="2" marker-end="url(#a)"/>
+<line x1="412" y1="125.0" x2="468" y2="125.0" stroke="#59636e" stroke-width="2" marker-end="url(#a)"/>
+<line x1="636" y1="125.0" x2="692" y2="125.0" stroke="#59636e" stroke-width="2" marker-end="url(#a)"/>
+<text x="216.0" y="115.0" font-size="12" fill="#59636e">cookies</text>
+<text x="664.0" y="115.0" font-size="12" fill="#59636e">bearer</text>
+<path d="M328.0 164 V210 H776.0 V166" fill="none" stroke="#59636e" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="552.0" y="200" font-size="12" fill="#59636e">session renewal for protected paths</text>
+<text x="32" y="48" text-anchor="start" font-size="15" font-weight="600">The browser never talks to the API directly</text>
+</g></svg>
